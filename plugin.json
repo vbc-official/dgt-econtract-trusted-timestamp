@@ -1,0 +1,17 @@
+{
+  "name": "dgt-econtract-trusted-timestamp",
+  "displayName": "Triển khai Hợp đồng điện tử và dịch vụ tin cậy theo Luật Giao dịch điện tử",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-econtract-trusted-timestamp",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triển khai Hợp đồng điện tử và dịch vụ tin cậy theo Luật Giao dịch điện tử - Thiết kế kiến trúc triển khai Hợp đồng điện tử (eContract) | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-econtract-trusted-timestamp cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-econtract-trusted-timestamp"
+  ]
+}
